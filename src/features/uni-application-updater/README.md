@@ -1,5 +1,7 @@
 # Uni Application Updater
 
+> **Parked (2026-11-30):** not in use, kept for a possible return. Leave it alone unless asked.
+
 Sends a daily formatted status update (🟢 open / 🟡 idle / 🔴 closed / 🟣 error)
 for a tracked list of master's programs, via the Alani Discord bot.
 

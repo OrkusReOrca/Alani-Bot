@@ -1,5 +1,7 @@
 # Emotion Detection
 
+> **Parked (2026-11-30):** not in use, kept for a possible return. Leave it alone unless asked.
+
 `.a emo <run1|runany|runall> m<modality dot-list|all> <d|s> [mif]` —
 triggers a run of the "Alani Emotion" pipeline (a **separate Python
 service, not part of this repo's own runtime** — see the root README's

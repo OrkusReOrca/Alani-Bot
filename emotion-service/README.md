@@ -1,5 +1,7 @@
 # Alani Emotion
 
+> **Parked (2026-11-30):** not in use, kept for a possible return. Leave it alone unless asked.
+
 **Two ways to use it, one at a time on the slot:**
 
 1. **Web dashboard** (the thesis demo) — set `DEMO_PASSWORD` and open `https://<slot>/app/`.

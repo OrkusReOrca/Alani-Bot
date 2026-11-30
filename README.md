@@ -262,6 +262,8 @@ website's: e.g. `bot.alatomy.com`, a CNAME at the DNS provider), then point ever
 
 ## Voice bridge
 
+> **Parked (2026-11-30):** not in use, kept for a possible return. Leave it alone unless asked.
+
 Lets voice-Alani (a separate app, running locally on the user's PC — not
 this repo) trigger things here by voice — reminders for now, via
 `src/features/db/voiceApi.js`, registering its routes into the shared
