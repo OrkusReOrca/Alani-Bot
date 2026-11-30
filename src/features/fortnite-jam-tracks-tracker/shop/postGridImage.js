@@ -21,11 +21,10 @@ async function buildShopGridImageBuffer() {
 }
 
 // Posts the grid to the configured Fortnite tracking channel — used by the
-// scheduled workflow (postGridRun.js/postRun.js). Also records where it
+// daily post (postRun.js) and by hand (postGridRun.js). Also records where it
 // landed (state.js's saveLastGridImage) so the ".a fjamtrack shop" command
-// can relay this exact image on demand without regenerating it (that needs
-// `canvas`, which isn't reliably buildable on every host — see
-// command.js) or needing to know the tracking channel itself.
+// can relay this exact image on demand without drawing it again or needing to
+// know the tracking channel itself.
 export async function postShopGridImage() {
   if (!config.botToken || !config.channelId) {
     throw new Error(

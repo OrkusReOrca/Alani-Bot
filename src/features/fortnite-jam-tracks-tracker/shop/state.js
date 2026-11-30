@@ -56,10 +56,7 @@ export function clearPendingDiff() {
 // of the message attachment), so the ".a fjamtrack shop" on-demand command
 // can relay it without needing to know DISCORD_FORTNITE_CHANNEL_ID itself
 // or make a Discord API call to search channel history — it just reads
-// this. Written by postShopGridImage() right after posting; committed back
-// to the repo by the scheduled workflow the same way state.json is, so
-// it's already present after any git pull, not just on the machine that
-// posted it.
+// this. Written by postShopGridImage() right after posting.
 export function saveLastGridImage(attachment) {
   fs.writeFileSync(LAST_GRID_PATH, JSON.stringify(attachment, null, 2), "utf-8");
 }

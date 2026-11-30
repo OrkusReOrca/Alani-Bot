@@ -11,11 +11,8 @@ src/
   bot.js                         the persistent 24/7 bot process — needed for
                                   interactive commands (slash + prefix both require
                                   a live gateway connection) AND for whichever daily
-                                  jobs run in-process (see common/dailyJobs.js) —
-                                  not every feature's daily job qualifies; some still
-                                  need GitHub Actions specifically (e.g. one needing
-                                  a native module bot-hosting.net's script policy
-                                  blocks), see "Daily jobs" in this README
+                                  jobs run in-process (see common/dailyJobs.js and
+                                  "Daily jobs" in this README)
   commands.js                    the registry of every `.a <name>` command (each
                                   must export `aiGuide` so .aii can use it)
   slashCommands.js               builds and registers the slash commands (at start-up when changed)
@@ -50,16 +47,14 @@ src/
       ...                       the rest of its code
 
 data/
-  <feature-name>/                this feature's persisted state / source data.
-                                  JSON state files are committed back to git by their
-                                  workflow on every scheduled run — UNLESS that job
-                                  now runs in-process (see "Daily jobs" below), in
-                                  which case it's written straight to the host's own
-                                  disk instead, same as *.db SQLite files (e.g.
-                                  orkus-info/) always have been — see .gitignore.
+  <feature-name>/                this feature's persisted state / source data,
+                                  written to the host's own disk by the running bot
+                                  (JSON state files in git are only what a new
+                                  install starts from; *.db files stay out of git —
+                                  see .gitignore).
 
 .github/workflows/
-  <feature-name>-*.yml           this feature's scheduled trigger(s)
+  <feature-name>-*.yml           a job run from GitHub by hand (scheduled jobs run in the bot)
 
 test/                             `npm test` - node:test suite (cloud backup)
 scripts/                          one-off helpers (generateBackupKey.js)
@@ -75,21 +70,18 @@ emotion-service/
 
 Each feature gets its own subfolder under `src/features/`, its own `data/`
 subfolder if it needs persisted state, its own npm scripts
-(`start:<feature>`, `test-send:<feature>`, etc.), and its own workflow file
-if it runs on a schedule. Code that's genuinely shared across features
+(`start:<feature>`, `test-send:<feature>`, etc.). Code that's genuinely shared across features
 (Discord send/receive helpers, auth, logging) lives in `src/common/`.
 
 Closely related capabilities that post to the same place can be grouped
 under one parent feature folder with sub-feature subfolders (e.g.
 `fortnite-jam-tracks-tracker/shop/`) instead of being separate top-level
 features — same rules apply one level deeper: each sub-feature still gets
-its own `data/` subfolder, npm scripts, and workflow file.
+its own `data/` subfolder and npm scripts.
 
-A feature is either a **daily job** — a `run()` function, either
-triggered in-process by `src/common/dailyJobs.js` on a timer, or still a
-standalone script triggered by a GitHub Actions workflow (when the bot
-host can't run it itself — see "Daily jobs" below for why that's not
-always a free choice) — or an **interactive command** (slash and/or
+A feature is either a **daily job** — a `run()` function triggered
+in-process by `src/common/dailyJobs.js` on a timer (see "Daily jobs"
+below) — or an **interactive command** (slash and/or
 prefix — needs `src/bot.js` connected 24/7, since Discord delivers
 interactions and messages over a live gateway connection, not something
 you can trigger on a schedule).
@@ -105,9 +97,7 @@ you can trigger on a schedule).
     grid image of every Jam Track currently in the purchasable item shop
     (new ones outlined in green), plus a message for tracks that left. Also
     available on demand via `.a fjamtrack shop`; bot owners can also force
-    an immediate re-check + re-post with `.a fjamtrack refresh` (useful
-    when the scheduled GitHub Actions cron runs very late — see "A note on
-    scheduled workflow timing" below).
+    an immediate re-check + re-post with `.a fjamtrack refresh`.
 - **[info](src/features/info/README.md)** — `/info` (or `.a info`), a brief
   self-introduction plus the current list of commands and features.
 - **[db](src/features/db/README.md)** — `.a db ...`, structured data
@@ -165,9 +155,7 @@ you can trigger on a schedule).
 `DD/MM/YYYY HH:MM` in GMT+7: 🟢 online · 🔴 offline (also detected after a
 crash, via a heartbeat file) · 🇫 Fortnite tracker sent · 🇺 uni tracker
 updated · ☁️ database updated to cloud · ☁️‼️ faulty cloud update · 🍋 emotion
-recognition called · 📀 database created/updated. The Fortnite line is posted
-from the GitHub Actions run, so add `DISCORD_STATUS_CHANNEL` as a repository
-secret too. Reserved for later: 📧 "Email from ...".
+recognition called · 📀 database created/updated. Reserved for later: 📧 "Email from ...".
 
 ## Tiers
 
@@ -412,14 +400,16 @@ finishes.
 3. Reuse `src/common/discordApi.js` for sending — extend it instead of
    duplicating REST calls if a new feature needs something it doesn't do yet.
 4. Add `start:<name>` / `test-send:<name>` scripts to the root `package.json`.
-5. Add a `.github/workflows/<name>-*.yml` if it needs to run on a schedule.
+5. Add it to `JOBS` in `src/common/dailyJobs.js` if it needs to run on a schedule.
 6. Write a `src/features/<name>/README.md` covering that feature's setup.
 
 ## Daily jobs
 
-Scheduled jobs (`uni-application-updater`'s daily post at 09:19 ICT, and the
-cloud backup at 00:00/06:00/12:00/18:00 ICT, plus once at every startup) run in-process; each can be gated
-by an on/off routine (see `.a setting routine`).
+Scheduled jobs (the Fortnite shop at 08:12 ICT, `uni-application-updater`'s
+daily post at 09:19 ICT, and the cloud backup at 00:00/06:00/12:00/18:00 ICT,
+plus once at every startup) run in-process; each can be gated by an on/off
+routine (see `.a setting routine`). A job whose time passes while the bot is
+off is not made up later.
 
 `uni-application-updater`'s daily update runs in-process, on a 30s-poll
 timer in `src/common/dailyJobs.js` (started from `bot.js`'s
@@ -436,44 +426,6 @@ own CLI entry point too (guarded so it only fires when the file is
 actually run as a script, not when `dailyJobs.js` imports it), so
 `npm run start:uni-application-updater` still works exactly as before.
 
-**`fortnite-jam-tracks-tracker`'s shop check/post is NOT here** — it was
-tried the same way and reverted. `postRun.js` needs the `canvas` native
-module to draw the grid image, and bot-hosting.net's script policy
-blocks native-module builds (the exact same constraint `.a fjamtrack
-shop`'s command already works around by never regenerating the grid
-live on this host — see that command's own comment). GitHub Actions'
-runners build `canvas` fine (an `apt-get` step installs its system libs
-first), so that job stays on its original `.github/workflows/*.yml`
-schedule, unchanged.
-
-## A note on scheduled workflow timing
-
-GitHub's `schedule` trigger is documented as best-effort, not exact — it
-can be delayed under high platform load, and GitHub specifically calls out
-round minutes (`:00`, `:05`, `:30`, the top of every hour) as the worst
-case, since every other repo on the platform tends to schedule there too.
-This was observed directly in this repo: crons set at `:00`/`:30` ran
-45-90 minutes late. There's no paid tier that fixes this — it's a
-platform-wide scheduling-service behavior, not a runner-capacity limit.
-This is exactly the lateness `uni-application-updater`'s move to
-`dailyJobs.js` sidesteps (its `:19` time lives on there, kept identical
-so the daily post still lands when users are used to, even though
-there's no GitHub queue left to dodge for that one). `fortnite-jam-
-tracks-tracker`'s shop check/post is still on real GitHub Actions cron
-(`:37`/`:12`) — it's stuck with this lateness risk until/unless `canvas`
-becomes buildable on the bot host some other way. If you ever add a new
-GitHub-Actions-scheduled workflow, follow the same off-round-minute
-pattern regardless.
-
-In practice this lateness isn't capped at the 45-90 minutes seen on
-round-minute crons generally — it's been observed running upwards of half
-a day late on `:37`/`:12` too, on days GitHub's Actions queue is under
-heavier load. `.a fjamtrack refresh` (bot owners only — see
-[src/features/fortnite-jam-tracks-tracker/shop/README.md](src/features/fortnite-jam-tracks-tracker/shop/README.md#on-demand-a-fjamtrack-refresh-bot-owners-only))
-exists specifically as the manual override for this: it fires
-`fortnite-jam-tracks-tracker-shop-refresh.yml` via the GitHub API rather
-than waiting for the queued cron, using a fine-grained PAT
-(`GITHUB_ACTIONS_TOKEN` + `GITHUB_REPO` — see `.env.example`). This
-doesn't fix GitHub's scheduling delay itself (nothing running on GitHub
-Actions can), it just gives a way to route around it on demand instead of
-waiting it out.
+The Fortnite shop job draws a picture with the `canvas` native module, so the
+host must be able to install it (see its README). `.a fjamtrack refresh` (bot
+owners) runs it again by hand.

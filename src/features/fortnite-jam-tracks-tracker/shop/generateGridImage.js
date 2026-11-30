@@ -53,7 +53,7 @@ function wrapTitle(ctx, title, maxWidth) {
 // `canvas` is a native module — imported dynamically, INSIDE this
 // function, rather than as a normal top-level import. This file is
 // reachable from src/bot.js (the persistent 24/7 process, via the
-// ".a fjamtrack shop" command), and a static top-level `import "canvas"`
+// daily job and ".a fjamtrack"), and a static top-level `import "canvas"`
 // runs immediately at process startup, before this function is ever
 // called. On a host that blocks canvas's native build step (e.g. an
 // allowScripts policy that denies node-gyp), that would crash the whole

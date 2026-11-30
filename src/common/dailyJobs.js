@@ -1,17 +1,10 @@
 // Runs the bot's scheduled jobs on an in-process timer. The bot is online
-// 24/7 on bot-hosting.net, so there's no reason to wait on GitHub's Actions
-// queue (seen running 30-48+ minutes late — see the workflow files' own
-// comments) for something the bot can just do itself.
+// 24/7, so there's no reason to wait on GitHub's Actions queue (seen running
+// 30-48+ minutes late) for something the bot can just do itself. A job whose
+// time passes while the bot is off is not made up later.
 //
-// fortnite-jam-tracks-tracker's shop check/post is NOT here, even though it
-// was originally moved here too — reverted back to GitHub Actions (see
-// fortnite-jam-tracks-tracker-shop-check.yml/-post.yml) because `postRun.js`
-// needs the `canvas` native module to draw the grid image, and
-// bot-hosting.net's script policy blocks native-module builds — this is the
-// exact same constraint command.js's ".a fjamtrack shop" already works
-// around by never regenerating the grid live on this host. GitHub Actions'
-// runners can build canvas fine (apt-get + npm install, see that workflow's
-// own steps), so that job has to stay there. Its on/off switch lives in
+// The Fortnite shop's check + post run here too (shop/daily.js). They draw a picture with the `canvas`
+// native module, so the host has to be able to build it. A routine's on/off switch lives in
 // features/settings/routines.js.
 //
 // Same simple poll pattern as orkus-info/scheduler.js: tick every 30s and
@@ -21,6 +14,7 @@
 // problem than the lateness this replaces).
 
 import { run as runUniUpdater } from "../features/uni-application-updater/run.js";
+import { runDailyShop } from "../features/fortnite-jam-tracks-tracker/shop/daily.js";
 import { runScheduledBackup } from "../features/cloud-backup/index.js";
 import { isRoutineEnabled } from "../features/settings/routines.js";
 import { ictParts } from "./time.js";
@@ -29,9 +23,10 @@ const CHECK_INTERVAL_MS = 30 * 1000;
 
 // times: ICT "HH:MM" slots. routine: the on/off routine (features/settings/
 // routines.js) that gates the job, if any.
-const JOBS = [
-  // Same time the GitHub Actions cron schedule used, so the daily post keeps
-  // landing when people are used to it.
+export const JOBS = [
+  // Same times the GitHub Actions cron schedules used, so the daily posts keep
+  // landing when people are used to them. (The shop changes at 07:00 ICT.)
+  { name: "fortnite-jam-tracks-tracker: shop", times: ["08:12"], routine: "fortnite", run: () => runDailyShop() },
   { name: "uni-application-updater: daily", times: ["09:19"], routine: "unitracker", run: () => runUniUpdater() },
   // Every 6 hours from midnight.
   { name: "cloud-backup", times: ["00:00", "06:00", "12:00", "18:00"], run: runScheduledBackup },

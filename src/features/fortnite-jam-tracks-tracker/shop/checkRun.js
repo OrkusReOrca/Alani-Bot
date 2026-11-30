@@ -19,13 +19,8 @@ export async function run() {
   console.log("Check complete — pending diff and state saved.");
 }
 
-// CLI entry point, used by the GitHub Actions workflow via
-// `npm run check:fortnite-jam-tracks-tracker-shop` (guarded so this only
-// fires when the file is actually run as a script, not on import — a
-// leftover from a brief attempt at running this in-process on the bot,
-// reverted because postRun.js needs the `canvas` native module, which
-// bot-hosting.net's script policy blocks from building; see
-// common/dailyJobs.js).
+// CLI entry point, for a run by hand: `npm run check:fortnite-jam-tracks-tracker-shop`
+// (guarded so it only fires when the file is run as a script, not on import).
 if (fileURLToPath(import.meta.url) === process.argv[1]) {
   run().catch((err) => {
     console.error(err);

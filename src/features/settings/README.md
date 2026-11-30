@@ -15,12 +15,7 @@ for the bot's settings. Works in any channel.
 | Name | What it controls | How "off" is enforced |
 |---|---|---|
 | `unitracker` | the daily uni-admissions post | `common/dailyJobs.js` skips the job while the routine is off |
-| `fortnite` | the Fortnite shop check + post | the two *scheduled* GitHub workflows (`-check.yml`, `-post.yml`) are disabled through the GitHub API; the manual `-refresh.yml`/`-grid.yml` keep working |
-
-Switching `fortnite` needs `GITHUB_ACTIONS_TOKEN` + `GITHUB_REPO` (already
-used by `.a fjamtrack refresh`) with Actions read/write. The GitHub call
-runs first and the stored setting only changes if it succeeds, so the
-setting never claims a state GitHub isn't in.
+| `fortnite` | the daily Fortnite shop check + post | `common/dailyJobs.js` skips the job while the routine is off; `.a fjamtrack refresh` still works |
 
 ## Adding a setting
 

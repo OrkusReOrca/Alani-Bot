@@ -3,14 +3,10 @@
 // commands require a live gateway connection to receive interactions.
 // Run with `npm start`.
 //
-// Scheduled jobs (uni-application-updater's daily post, the 6-hourly cloud
-// backup) run on an in-process timer — see common/dailyJobs.js — instead of
-// GitHub Actions cron, since this bot is online 24/7 and doesn't need to
-// wait on GitHub's Actions queue (which was seen running 30-48+ minutes
-// late). fortnite-jam-tracks-tracker's shop check/post was tried the same
-// way and reverted back to GitHub Actions — its post step needs the
-// `canvas` native module, which bot-hosting.net's script policy blocks from
-// building (see common/dailyJobs.js's comment for the full story).
+// Scheduled jobs (the Fortnite Jam Tracks shop and uni-application-updater
+// daily posts, the 6-hourly cloud backup) run on an in-process timer — see
+// common/dailyJobs.js — instead of GitHub Actions cron, since this bot is
+// online 24/7 and doesn't need to wait on GitHub's Actions queue.
 //
 // In a DM with the bot the leading ".a" can be dropped ("info", "t bp list" — see
 // common/commandParsing.js), and a plain yes/no answers a pill reminder

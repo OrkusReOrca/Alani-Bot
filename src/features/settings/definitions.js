@@ -14,6 +14,6 @@ export const SETTING_DEFINITIONS = {
   "routine.fortnite": {
     default: ON,
     allowed: [ON, OFF],
-    description: "Fortnite Jam Tracks shop check + post (runs as scheduled GitHub Actions workflows)",
+    description: "Daily Fortnite Jam Tracks shop check + post (runs in-process, see common/dailyJobs.js)",
   },
 };

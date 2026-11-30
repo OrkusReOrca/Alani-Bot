@@ -6,10 +6,8 @@ friend server.
 1. **[shop](shop/README.md)** — the purchasable item shop's Jam Tracks
    section. Grid image of everything currently for sale (poster, name,
    price, days left), new/rerun tracks outlined in green, plus a message
-   for tracks that left. Runs 7:37 AM (check) and 8:12 AM (post) Bangkok
-   time via GitHub Actions cron — NOT in-process on the persistent bot,
-   unlike some other daily jobs in this repo; see the root README's
-   "Daily jobs" section for why.
+   for tracks that left. Runs daily at 8:12 AM Bangkok time on the bot's own
+   timer (`src/common/dailyJobs.js`).
 
 Part of the [Alani-Bot](../../../README.md) repo.
 
@@ -20,21 +18,8 @@ src/features/fortnite-jam-tracks-tracker/
   shop/       purchasable item shop tracking (see shop/README.md)
 
 data/fortnite-jam-tracks-tracker/
-  shop/       shop/state.json, shop/pending-diff.json
-
-.github/workflows/
-  fortnite-jam-tracks-tracker-shop-check.yml
-  fortnite-jam-tracks-tracker-shop-post.yml
-  fortnite-jam-tracks-tracker-shop-grid.yml       (manual-only, no cron)
+  shop/       shop/state.json, shop/pending-diff.json, shop/last-grid.json
 ```
-
-`check`/`post` briefly moved in-process on the persistent bot's daily
-timer (`src/common/dailyJobs.js`) but were moved back — `post` needs the
-`canvas` native module to draw the grid image, and bot-hosting.net's
-script policy blocks native-module builds (confirmed the hard way:
-`Cannot find module '../build/Release/canvas.node'` in production). Both
-workflows' `schedule:` trigger is active again. See shop/README.md's
-"Schedule" section and the root README's "Daily jobs" section.
 
 This is grouped under a parent `fortnite-jam-tracks-tracker/` folder
 (rather than being a bare top-level feature) so a related sub-feature can

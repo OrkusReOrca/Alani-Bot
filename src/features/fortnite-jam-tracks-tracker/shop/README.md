@@ -8,13 +8,16 @@ Sub-feature of [fortnite-jam-tracks-tracker](../README.md). Part of the
 
 ## How it works
 
-Runs as two separate steps, ~30 minutes apart:
+The bot's own daily timer (`src/common/dailyJobs.js`) runs both steps one
+after the other at **8:12 AM Bangkok time** (`daily.js`; the shop changes at
+7:00). If the bot is off at that minute, that day is skipped: use
+`.a fjamtrack refresh`. `.a setting routine fortnite setOFF` stops it.
 
-1. **Check** (~7:37 AM Bangkok time) — fetches the current shop from
+1. **Check** — fetches the current shop from
    [fortnite-api.com](https://fortnite-api.com) (a public, key-free API
    that mirrors the real in-game shop), diffs it against yesterday's saved
    snapshot, and saves the diff + new snapshot.
-2. **Post** (~8:12 AM Bangkok time) — reads that diff and posts to Discord,
+2. **Post** — reads that diff and posts to Discord,
    in this order:
    - **The grid image** — every track currently in the shop as a
      poster-thumbnail-and-name grid, sorted newest-to-oldest by shop add
@@ -39,20 +42,11 @@ Runs as two separate steps, ~30 minutes apart:
      reflects today's full shop either way); the text message only sends
      when there's something to report.
 
-The two steps are split (rather than one script doing both) to give a
-buffer window — still real GitHub Actions runs, each on its own
-`.github/workflows/*.yml` cron. (A brief attempt moved both in-process on
-the persistent bot; reverted because `post` needs the `canvas` native
-module, which bot-hosting.net's script policy blocks from building — see
-the root README's "Daily jobs" section.) Both times are deliberately off
-round minutes — see the root README's note on scheduled workflow timing
-for why.
-
 ### Why fortnite-api.com instead of fortnite.gg directly
 
 The user-requested source, `fortnite.gg/shop?filter=jamtracks`, is
 Cloudflare-protected (bot-challenge scripts load on every request) — a
-plain HTTP fetch from a CI runner gets a 403, and building around that
+plain HTTP fetch from a server gets a 403, and building around that
 challenge deliberately isn't something this bot does. fortnite-api.com is
 a public, well-known third-party API mirroring the same official shop data
 with no auth required, and its `tracks` field on each shop entry is what's
@@ -70,11 +64,10 @@ Same `.env` file as other features (repo root):
 
 `DISCORD_BOT_TOKEN` is shared with every feature in this repo.
 
-The grid image uses the `canvas` npm package, which is a native module —
-`fortnite-jam-tracks-tracker-shop-post.yml` installs its system libraries
-(`libcairo2-dev` etc.) via `apt-get` before `npm install`. Running `post`
-locally on a non-Debian machine may need the equivalent packages for your
-OS (see [node-canvas's install docs](https://github.com/Automattic/node-canvas#compiling)).
+The grid image uses the `canvas` npm package, which is a native module: the
+host must be able to install it, and needs fonts for the track names. If it
+cannot be loaded, only this job fails, not the bot. See
+[node-canvas's install docs](https://github.com/Automattic/node-canvas#compiling).
 
 ## Test delivery
 
@@ -112,75 +105,30 @@ correct, since today's new/left status was already reported once.
 
 Replies with the most recently posted grid image in whichever channel you
 typed it in — from local state (`data/fortnite-jam-tracks-tracker/shop/last-grid.json`,
-written by `postShopGridImage()` right after each scheduled post, committed
-back to the repo the same way `state.json` is). Handled by the persistent
-bot process (`command.js`, see the root README's "Persistent bot"
-section), not a script — needs the bot running, but
-**not** `DISCORD_FORTNITE_CHANNEL_ID` or any Discord API lookup of its
-own; it just reads that file.
+written by `postShopGridImage()` right after each daily post). Handled by
+`command.js`, which does **not** need `DISCORD_FORTNITE_CHANNEL_ID` or any
+Discord API lookup of its own; it just reads that file. It does not draw the
+grid again: the shop changes once a day, so the last posted grid is the
+current one almost all the time.
 
-Deliberately does NOT regenerate the grid live like `npm run post-grid`
-does — that needs `canvas`, a native module some hosts won't let build
-(bot-hosting.net's default script policy blocks it, which crashed the
-whole bot the first time this command tried to run it). Since the grid
-only actually changes once a day when the shop rotates, relaying whatever
-the scheduled workflow posted most recently is equivalent in practice, and
-sidesteps needing `canvas` on the bot's host entirely.
-
-First use after adding this feature will say "No grid image has been
-posted yet" until the next scheduled post (or a manual `workflow_dispatch`
-of `fortnite-jam-tracks-tracker-shop-grid.yml` or `-post.yml`) actually
-runs and commits `last-grid.json` for the first time.
+First use says "No grid image has been posted yet" until a post has run.
 
 ## On-demand: `.a fjamtrack refresh` (bot owners only)
 
 `DISCORD_OWNER_0`/`DISCORD_OWNER_1` only (same allowlist as `.a db` — see
 `src/common/auth.js`); anyone else gets "Unauthorized user, no
-permission". Fires `fortnite-jam-tracks-tracker-shop-refresh.yml` via the
-GitHub API (`src/common/githubActions.js`) instead of waiting on the
-scheduled cron below — this is the escape hatch for when that cron runs
-very late (GitHub's `schedule` trigger is best-effort; see the root
-README's "A note on scheduled workflow timing" — this has been observed
-running upwards of half a day late, not just the 45-90 minutes seen on
-round-minute crons generally).
+permission". Runs the daily check + post right now and replies when the post
+is in the channel, or says why it failed. Asking again while one is running
+joins it. It works also while the routine is switched off.
 
-Needs `GITHUB_ACTIONS_TOKEN` + `GITHUB_REPO` in the bot's `.env` (see
-`.env.example` for how to generate the token) — without them, the command
-replies that it isn't configured rather than failing silently. Same
-`canvas` constraint as everything else in this file means the bot can't
-just re-run check+post in-process on its own host — the command only
-confirms GitHub accepted the trigger; the actual grid + update message
-land in the channel a minute or two later, once that workflow's runner
-actually finishes, same as the normal daily flow.
+A second run on the same day finds nothing new (the first moved the saved
+shop on) and skips the text message, though the grid image posts again.
 
-Running this while the scheduled `-check.yml`/`-post.yml` are *also*
-still queued for the day (rather than having failed to run at all) is
-harmless — whichever runs second will just find nothing new to report
-(the first already updated `state.json`) and skip the text message, though
-the grid image itself will post again since that part always sends
-regardless of whether anything changed.
+## Saved state
 
-## Schedule
-
-Four workflows, all triggerable manually from the Actions tab
-(`workflow_dispatch`) in addition to their schedule — see the root
-README's "Daily jobs" section for why these run here and not in-process
-on the bot like some other daily jobs in this repo (short version:
-`post` needs the `canvas` native module, which bot-hosting.net's script
-policy blocks from building):
-
-- `fortnite-jam-tracks-tracker-shop-check.yml` — ~7:37 AM Bangkok, cron.
-- `fortnite-jam-tracks-tracker-shop-post.yml` — ~8:12 AM Bangkok, cron.
-  Runs the full daily flow (grid image + update text message).
-- `fortnite-jam-tracks-tracker-shop-grid.yml` — **manual only**, no cron.
-  Runs just `post-grid` above, for triggering the grid image by itself.
-- `fortnite-jam-tracks-tracker-shop-refresh.yml` — **manual only**, no
-  cron, triggered via the GitHub API rather than the Actions tab in
-  practice (see `.a fjamtrack refresh` above). Runs check then post back
-  to back, for forcing an immediate full re-check + re-post.
-
-Add `DISCORD_FORTNITE_CHANNEL_ID` as a repo secret alongside the existing
-`DISCORD_BOT_TOKEN` to activate all four.
+`data/fortnite-jam-tracks-tracker/shop/` holds `state.json` (the last shop
+seen), `pending-diff.json` and `last-grid.json`. The running bot writes them on
+its own disk; the copies in git are only what a new install starts from.
 
 ## First run
 
