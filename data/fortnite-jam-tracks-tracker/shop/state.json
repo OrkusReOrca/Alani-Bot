@@ -161,6 +161,15 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
+  "sid_placeholder_90": {
+    "id": "sid_placeholder_90",
+    "title": "My Songs Know What You Did In The Dark (Light Em Up)",
+    "artist": "Fall Out Boy",
+    "image": "https://cdn.fortnite-api.com/tracks/18550066baae87f2.jpg",
+    "price": 500,
+    "inDate": "2026-12-01T00:00:00Z",
+    "outDate": "2026-12-31T23:59:59.999Z"
+  },
   "sid_placeholder_10": {
     "id": "sid_placeholder_10",
     "title": "Party Rock Anthem",
@@ -179,14 +188,14 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_90": {
-    "id": "sid_placeholder_90",
-    "title": "My Songs Know What You Did In The Dark (Light Em Up)",
-    "artist": "Fall Out Boy",
-    "image": "https://cdn.fortnite-api.com/tracks/18550066baae87f2.jpg",
+  "sid_placeholder_57": {
+    "id": "sid_placeholder_57",
+    "title": "vampire",
+    "artist": "Olivia Rodrigo",
+    "image": "https://cdn.fortnite-api.com/tracks/0c786931b7cdd03e.jpg",
     "price": 500,
-    "inDate": "2026-12-01T00:00:00Z",
-    "outDate": "2026-12-31T23:59:59.999Z"
+    "inDate": "2026-12-02T00:00:00Z",
+    "outDate": "2026-12-06T23:59:59.999Z"
   },
   "sid_placeholder_947": {
     "id": "sid_placeholder_947",
@@ -278,6 +287,15 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
+  "sid_placeholder_808": {
+    "id": "sid_placeholder_808",
+    "title": "maggots for brains",
+    "artist": "Olivia Rodrigo",
+    "image": "https://cdn.fortnite-api.com/tracks/81b96835d18e25cd.jpg",
+    "price": 500,
+    "inDate": "2026-12-02T00:00:00Z",
+    "outDate": "2026-12-06T23:59:59.999Z"
+  },
   "sid_placeholder_854": {
     "id": "sid_placeholder_854",
     "title": "Hell Again",
@@ -295,6 +313,15 @@
     "price": 3400,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-05T23:59:59.999Z"
+  },
+  "sid_placeholder_252": {
+    "id": "sid_placeholder_252",
+    "title": "Never Back Down",
+    "artist": "NickEh30",
+    "image": "https://cdn.fortnite-api.com/tracks/5118aab9c5606449.jpg",
+    "price": 2400,
+    "inDate": "2026-12-02T00:00:00Z",
+    "outDate": "2026-12-04T23:59:59.999Z"
   },
   "sid_placeholder_261": {
     "id": "sid_placeholder_261",
@@ -331,6 +358,15 @@
     "price": 2200,
     "inDate": "2026-11-15T00:00:00Z",
     "outDate": "2026-12-14T23:59:59.999Z"
+  },
+  "sid_placeholder_807": {
+    "id": "sid_placeholder_807",
+    "title": "drop dead",
+    "artist": "Olivia Rodrigo",
+    "image": "https://cdn.fortnite-api.com/tracks/70bdc600a5bffe34.jpg",
+    "price": 500,
+    "inDate": "2026-12-02T00:00:00Z",
+    "outDate": "2026-12-06T23:59:59.999Z"
   },
   "sid_placeholder_196": {
     "id": "sid_placeholder_196",
@@ -547,15 +583,6 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
-  },
-  "sid_placeholder_665": {
-    "id": "sid_placeholder_665",
-    "title": "Get Lucky",
-    "artist": "Daft Punk ft. Pharrell Williams and Nile Rodgers",
-    "image": "https://cdn.fortnite-api.com/tracks/b20aba41b71ef0ec.jpg",
-    "price": 500,
-    "inDate": "2026-11-28T00:00:00Z",
-    "outDate": "2026-12-01T23:59:59.999Z"
   },
   "sid_placeholder_927": {
     "id": "sid_placeholder_927",
@@ -835,6 +862,15 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_806": {
+    "id": "sid_placeholder_806",
+    "title": "deja vu",
+    "artist": "Olivia Rodrigo",
+    "image": "https://cdn.fortnite-api.com/tracks/ddf094dd778a3303.jpg",
+    "price": 500,
+    "inDate": "2026-12-02T00:00:00Z",
+    "outDate": "2026-12-06T23:59:59.999Z"
   },
   "sid_placeholder_417": {
     "id": "sid_placeholder_417",
