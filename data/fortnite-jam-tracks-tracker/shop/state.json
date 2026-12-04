@@ -8,6 +8,15 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
+  "sid_placeholder_78": {
+    "id": "sid_placeholder_78",
+    "title": "Poker Face",
+    "artist": "Lady Gaga",
+    "image": "https://cdn.fortnite-api.com/tracks/c87588fd0a3ff8a9.jpg",
+    "price": 500,
+    "inDate": "2026-11-30T00:00:00Z",
+    "outDate": "2026-12-31T23:59:59.999Z"
+  },
   "sid_placeholder_218": {
     "id": "sid_placeholder_218",
     "title": "CHIHIRO",
@@ -16,6 +25,15 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_712": {
+    "id": "sid_placeholder_712",
+    "title": "The Power Of Love",
+    "artist": "Huey Lewis & The News",
+    "image": "https://cdn.fortnite-api.com/tracks/32c90afd6a72defd.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
   },
   "sid_placeholder_482": {
     "id": "sid_placeholder_482",
@@ -71,15 +89,6 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_257": {
-    "id": "sid_placeholder_257",
-    "title": "Can't Stop The Feeling!",
-    "artist": "Justin Timberlake",
-    "image": "https://cdn.fortnite-api.com/tracks/6b77d0e5184348c8.jpg",
-    "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
-  },
   "sid_placeholder_260": {
     "id": "sid_placeholder_260",
     "title": "Sexy And I Know It",
@@ -134,6 +143,15 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
+  "sid_placeholder_427": {
+    "id": "sid_placeholder_427",
+    "title": "Wishing Well",
+    "artist": "Juice WRLD",
+    "image": "https://cdn.fortnite-api.com/tracks/45dcbe529aab4260.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
+  },
   "sid_placeholder_852": {
     "id": "sid_placeholder_852",
     "title": "Meow",
@@ -160,6 +178,15 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_725": {
+    "id": "sid_placeholder_725",
+    "title": "No One Noticed",
+    "artist": "The Marías",
+    "image": "https://cdn.fortnite-api.com/tracks/dada5bed8c8f0645.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
   },
   "sid_placeholder_90": {
     "id": "sid_placeholder_90",
@@ -269,14 +296,14 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_638": {
-    "id": "sid_placeholder_638",
-    "title": "On Melancholy Hill",
-    "artist": "Gorillaz",
-    "image": "https://cdn.fortnite-api.com/tracks/8fa89b7c29cf8a6c.jpg",
+  "sid_placeholder_54": {
+    "id": "sid_placeholder_54",
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "image": "https://cdn.fortnite-api.com/tracks/d03dcee0701748bc.jpg",
     "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
   },
   "sid_placeholder_775": {
     "id": "sid_placeholder_775",
@@ -359,6 +386,15 @@
     "inDate": "2026-11-15T00:00:00Z",
     "outDate": "2026-12-14T23:59:59.999Z"
   },
+  "sid_placeholder_21": {
+    "id": "sid_placeholder_21",
+    "title": "All The Stars",
+    "artist": "Kendrick Lamar ft. SZA",
+    "image": "https://cdn.fortnite-api.com/tracks/9355953c94d6dc99.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
+  },
   "sid_placeholder_807": {
     "id": "sid_placeholder_807",
     "title": "drop dead",
@@ -367,15 +403,6 @@
     "price": 500,
     "inDate": "2026-12-02T00:00:00Z",
     "outDate": "2026-12-06T23:59:59.999Z"
-  },
-  "sid_placeholder_196": {
-    "id": "sid_placeholder_196",
-    "title": "Stronger (What Doesn't Kill You)",
-    "artist": "Kelly Clarkson",
-    "image": "https://cdn.fortnite-api.com/tracks/a10a4bb20d5894ac.jpg",
-    "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
   },
   "sid_placeholder_432": {
     "id": "sid_placeholder_432",
@@ -394,6 +421,24 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_190": {
+    "id": "sid_placeholder_190",
+    "title": "Ella Baila Sola",
+    "artist": "Eslabon Armado, Peso Pluma",
+    "image": "https://cdn.fortnite-api.com/tracks/c427d60e31a4f1a4.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
+  },
+  "sid_placeholder_685": {
+    "id": "sid_placeholder_685",
+    "title": "EARFQUAKE",
+    "artist": "Tyler, The Creator",
+    "image": "https://cdn.fortnite-api.com/tracks/05417f360116136c.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
   },
   "sid_placeholder_70": {
     "id": "sid_placeholder_70",
@@ -476,6 +521,15 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
+  "sid_placeholder_753": {
+    "id": "sid_placeholder_753",
+    "title": "So Far So Fake",
+    "artist": "Pierce The Veil",
+    "image": "https://cdn.fortnite-api.com/tracks/a5bbe5c57b8b8b73.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
+  },
   "sid_placeholder_300": {
     "id": "sid_placeholder_300",
     "title": "Kryptonite",
@@ -502,6 +556,15 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_298": {
+    "id": "sid_placeholder_298",
+    "title": "In The End",
+    "artist": "Linkin Park",
+    "image": "https://cdn.fortnite-api.com/tracks/1275ee566e69ded2.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
   },
   "sid_placeholder_266": {
     "id": "sid_placeholder_266",
@@ -539,15 +602,6 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_787": {
-    "id": "sid_placeholder_787",
-    "title": "Taxes",
-    "artist": "Geese",
-    "image": "https://cdn.fortnite-api.com/tracks/6456d2b8f2173c3e.jpg",
-    "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
-  },
   "sid_placeholder_100": {
     "id": "sid_placeholder_100",
     "title": "Black Hole Sun",
@@ -566,14 +620,14 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_695": {
-    "id": "sid_placeholder_695",
-    "title": "LA CHONA",
-    "artist": "LOS TUCANES DE TIJUANA",
-    "image": "https://cdn.fortnite-api.com/tracks/e397085ecf2f0b26.jpg",
+  "sid_placeholder_755": {
+    "id": "sid_placeholder_755",
+    "title": "BIBBIDIBA",
+    "artist": "Hoshimachi Suisei",
+    "image": "https://cdn.fortnite-api.com/tracks/7cd2868e71762f85.jpg",
     "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
+    "inDate": "2026-12-03T00:00:00Z",
+    "outDate": "2026-12-06T23:59:59.999Z"
   },
   "sid_placeholder_342": {
     "id": "sid_placeholder_342",
@@ -592,15 +646,6 @@
     "price": 3200,
     "inDate": "2026-11-29T00:00:00Z",
     "outDate": "2026-12-08T23:59:59.999Z"
-  },
-  "sid_placeholder_18": {
-    "id": "sid_placeholder_18",
-    "title": "Numb",
-    "artist": "Linkin Park",
-    "image": "https://cdn.fortnite-api.com/tracks/5a6b447f41afebda.jpg",
-    "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
   },
   "sid_placeholder_299": {
     "id": "sid_placeholder_299",
@@ -628,6 +673,15 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_754": {
+    "id": "sid_placeholder_754",
+    "title": "Stellar Stellar",
+    "artist": "Hoshimachi Suisei",
+    "image": "https://cdn.fortnite-api.com/tracks/c3115d28530a2d34.jpg",
+    "price": 500,
+    "inDate": "2026-12-03T00:00:00Z",
+    "outDate": "2026-12-06T23:59:59.999Z"
   },
   "sid_placeholder_140": {
     "id": "sid_placeholder_140",
@@ -674,15 +728,6 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_692": {
-    "id": "sid_placeholder_692",
-    "title": "Manchild",
-    "artist": "Sabrina Carpenter",
-    "image": "https://cdn.fortnite-api.com/tracks/6b54d4ae10a7742e.jpg",
-    "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
-  },
   "sid_placeholder_184": {
     "id": "sid_placeholder_184",
     "title": "XO Tour Llif3",
@@ -700,6 +745,15 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_206": {
+    "id": "sid_placeholder_206",
+    "title": "Toxicity",
+    "artist": "System Of A Down",
+    "image": "https://cdn.fortnite-api.com/tracks/9454f718a0154273.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
   },
   "sid_placeholder_53": {
     "id": "sid_placeholder_53",
@@ -728,15 +782,6 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_791": {
-    "id": "sid_placeholder_791",
-    "title": "4 Raws",
-    "artist": "EsDeeKid",
-    "image": "https://cdn.fortnite-api.com/tracks/8b5f1b39302aa542.jpg",
-    "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
-  },
   "sid_placeholder_789": {
     "id": "sid_placeholder_789",
     "title": "I'm So ATL",
@@ -744,33 +789,6 @@
     "image": "https://cdn.fortnite-api.com/tracks/5fd87f8af8748490.jpg",
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
-    "outDate": "2026-12-31T23:59:59.999Z"
-  },
-  "sid_placeholder_690": {
-    "id": "sid_placeholder_690",
-    "title": "Enemy",
-    "artist": "Imagine Dragons, JID, Arcane",
-    "image": "https://cdn.fortnite-api.com/tracks/e5b1c394bfbc92d4.jpg",
-    "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
-  },
-  "sid_placeholder_478": {
-    "id": "sid_placeholder_478",
-    "title": "Adam's Song",
-    "artist": "blink-182",
-    "image": "https://cdn.fortnite-api.com/tracks/715809facf49e92f.jpg",
-    "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
-  },
-  "sid_placeholder_78": {
-    "id": "sid_placeholder_78",
-    "title": "Poker Face",
-    "artist": "Lady Gaga",
-    "image": "https://cdn.fortnite-api.com/tracks/c87588fd0a3ff8a9.jpg",
-    "price": 500,
-    "inDate": "2026-11-30T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
   "sid_placeholder_09": {
@@ -800,15 +818,6 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_879": {
-    "id": "sid_placeholder_879",
-    "title": "El Sonidito",
-    "artist": "Hechizeros Band",
-    "image": "https://cdn.fortnite-api.com/tracks/3a55dd21fd1d7a0f.jpg",
-    "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
-  },
   "sid_placeholder_688": {
     "id": "sid_placeholder_688",
     "title": "OIIA OIIA (Spinning Cat)",
@@ -817,15 +826,6 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
-  },
-  "sid_placeholder_130": {
-    "id": "sid_placeholder_130",
-    "title": "Applause",
-    "artist": "Lady Gaga",
-    "image": "https://cdn.fortnite-api.com/tracks/641b4c2097b571e0.jpg",
-    "price": 500,
-    "inDate": "2026-11-30T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
   },
   "sid_placeholder_80": {
     "id": "sid_placeholder_80",
@@ -889,6 +889,15 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_307": {
+    "id": "sid_placeholder_307",
+    "title": "Espresso",
+    "artist": "Sabrina Carpenter",
+    "image": "https://cdn.fortnite-api.com/tracks/3e0d7465fdb7170b.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
   },
   "sid_placeholder_483": {
     "id": "sid_placeholder_483",
@@ -971,15 +980,6 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_255": {
-    "id": "sid_placeholder_255",
-    "title": "HUMBLE.",
-    "artist": "Kendrick Lamar",
-    "image": "https://cdn.fortnite-api.com/tracks/03f2a3e923c4eaca.jpg",
-    "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
-  },
   "sid_placeholder_142": {
     "id": "sid_placeholder_142",
     "title": "X Gon' Give It To Ya",
@@ -1007,6 +1007,15 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
+  "sid_placeholder_28": {
+    "id": "sid_placeholder_28",
+    "title": "Come & Go",
+    "artist": "Juice WRLD w/ Marshmello",
+    "image": "https://cdn.fortnite-api.com/tracks/fdeedd9dcef81110.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
+  },
   "sid_placeholder_528": {
     "id": "sid_placeholder_528",
     "title": "I Want It That Way",
@@ -1024,6 +1033,15 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_16": {
+    "id": "sid_placeholder_16",
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "image": "https://cdn.fortnite-api.com/tracks/6791ff641768cceb.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
   },
   "sid_placeholder_119": {
     "id": "sid_placeholder_119",
@@ -1052,6 +1070,15 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
+  "sid_placeholder_193": {
+    "id": "sid_placeholder_193",
+    "title": "Get Low",
+    "artist": "Lil Jon & The East Side Boyz ft. Ying Yang Twins",
+    "image": "https://cdn.fortnite-api.com/tracks/f90c4a59e59660f3.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
+  },
   "sid_placeholder_823": {
     "id": "sid_placeholder_823",
     "title": "He Gets Me So High",
@@ -1060,24 +1087,6 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
-  },
-  "sid_placeholder_615": {
-    "id": "sid_placeholder_615",
-    "title": "SLAY!",
-    "artist": "Eternxlkz",
-    "image": "https://cdn.fortnite-api.com/tracks/d5a772c4837fa2c4.jpg",
-    "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
-  },
-  "sid_placeholder_439": {
-    "id": "sid_placeholder_439",
-    "title": "My House",
-    "artist": "Flo Rida",
-    "image": "https://cdn.fortnite-api.com/tracks/ea0060d26a7907b0.jpg",
-    "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
   },
   "sid_placeholder_724": {
     "id": "sid_placeholder_724",
@@ -1115,23 +1124,14 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_760": {
-    "id": "sid_placeholder_760",
-    "title": "Move (Adapted)",
-    "artist": "1K Phew, Lecrae",
-    "image": "https://cdn.fortnite-api.com/tracks/5ed4979b7119cf8a.jpg",
+  "sid_placeholder_734": {
+    "id": "sid_placeholder_734",
+    "title": "Be Sweet",
+    "artist": "Japanese Breakfast",
+    "image": "https://cdn.fortnite-api.com/tracks/bd27e506937ee43c.jpg",
     "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
-  },
-  "sid_placeholder_581": {
-    "id": "sid_placeholder_581",
-    "title": "Liar",
-    "artist": "Jelly Roll",
-    "image": "https://cdn.fortnite-api.com/tracks/65cc80168bc65305.jpg",
-    "price": 500,
-    "inDate": "2026-11-27T00:00:00Z",
-    "outDate": "2026-12-03T23:59:59.999Z"
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
   },
   "sid_placeholder_825": {
     "id": "sid_placeholder_825",
@@ -1141,6 +1141,15 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_291": {
+    "id": "sid_placeholder_291",
+    "title": "Black Beatles",
+    "artist": "Rae Sremmurd ft. Gucci Mane",
+    "image": "https://cdn.fortnite-api.com/tracks/1f97277b25c402e9.jpg",
+    "price": 500,
+    "inDate": "2026-12-04T00:00:00Z",
+    "outDate": "2026-12-10T23:59:59.999Z"
   },
   "sid_placeholder_168": {
     "id": "sid_placeholder_168",
