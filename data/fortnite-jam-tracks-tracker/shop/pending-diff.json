@@ -1,4 +1,123 @@
 {
-  "newTracks": [],
-  "leftTracks": []
+  "newTracks": [
+    {
+      "id": "sid_placeholder_886",
+      "title": "Saikyo Megami (最強女神†ウーサペコラ)",
+      "artist": "Usada Pekora",
+      "image": "https://cdn.fortnite-api.com/tracks/1ed7e649ba3498b3.jpg",
+      "price": 500,
+      "inDate": "2026-12-07T00:00:00Z",
+      "outDate": "2026-12-20T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_889",
+      "title": "Say! Fanfare! (ファンファーレ!/白上フブキ [オリジナル曲])",
+      "artist": "Shirakami Fubuki",
+      "image": "https://cdn.fortnite-api.com/tracks/85d2b30e659b1681.jpg",
+      "price": 500,
+      "inDate": "2026-12-07T00:00:00Z",
+      "outDate": "2026-12-20T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_888",
+      "title": "KONKON Beats (白上フブキ)",
+      "artist": "Shirakami Fubuki",
+      "image": "https://cdn.fortnite-api.com/tracks/75523b3ea85fe68b.jpg",
+      "price": 500,
+      "inDate": "2026-12-07T00:00:00Z",
+      "outDate": "2026-12-20T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_887",
+      "title": "PEKORANDOMBRAIN! (ぺこらんだむぶれいん！[ホロライブ/兎田ぺこら])",
+      "artist": "Usada Pekora",
+      "image": "https://cdn.fortnite-api.com/tracks/631cec81e893c230.jpg",
+      "price": 1400,
+      "inDate": "2026-12-07T00:00:00Z",
+      "outDate": "2026-12-20T23:59:59.999Z"
+    }
+  ],
+  "leftTracks": [
+    {
+      "id": "sid_placeholder_57",
+      "title": "vampire",
+      "artist": "Olivia Rodrigo",
+      "image": "https://cdn.fortnite-api.com/tracks/0c786931b7cdd03e.jpg",
+      "price": 500,
+      "inDate": "2026-12-02T00:00:00Z",
+      "outDate": "2026-12-06T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_947",
+      "title": "GRIM FREESTYLE",
+      "artist": "A$AP Rocky",
+      "image": "https://cdn.fortnite-api.com/tracks/1b8dd9d74bf19843.jpg",
+      "price": 1100,
+      "inDate": "2026-11-06T00:00:00Z",
+      "outDate": "2026-12-06T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_948",
+      "title": "RIOT (Rowdy Pipe’n)",
+      "artist": "A$AP Rocky",
+      "image": "https://cdn.fortnite-api.com/tracks/cca24060815e192d.jpg",
+      "price": 1100,
+      "inDate": "2026-11-06T00:00:00Z",
+      "outDate": "2026-12-06T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_950",
+      "title": "Lord Pretty Flacko Jodye 2 (LPFJ2)",
+      "artist": "A$AP Rocky",
+      "image": "https://cdn.fortnite-api.com/tracks/1c14826faaa820e1.jpg",
+      "price": 1100,
+      "inDate": "2026-11-06T00:00:00Z",
+      "outDate": "2026-12-06T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_808",
+      "title": "maggots for brains",
+      "artist": "Olivia Rodrigo",
+      "image": "https://cdn.fortnite-api.com/tracks/81b96835d18e25cd.jpg",
+      "price": 500,
+      "inDate": "2026-12-02T00:00:00Z",
+      "outDate": "2026-12-06T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_807",
+      "title": "drop dead",
+      "artist": "Olivia Rodrigo",
+      "image": "https://cdn.fortnite-api.com/tracks/70bdc600a5bffe34.jpg",
+      "price": 500,
+      "inDate": "2026-12-02T00:00:00Z",
+      "outDate": "2026-12-06T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_755",
+      "title": "BIBBIDIBA",
+      "artist": "Hoshimachi Suisei",
+      "image": "https://cdn.fortnite-api.com/tracks/7cd2868e71762f85.jpg",
+      "price": 500,
+      "inDate": "2026-12-03T00:00:00Z",
+      "outDate": "2026-12-06T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_754",
+      "title": "Stellar Stellar",
+      "artist": "Hoshimachi Suisei",
+      "image": "https://cdn.fortnite-api.com/tracks/c3115d28530a2d34.jpg",
+      "price": 500,
+      "inDate": "2026-12-03T00:00:00Z",
+      "outDate": "2026-12-06T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_806",
+      "title": "deja vu",
+      "artist": "Olivia Rodrigo",
+      "image": "https://cdn.fortnite-api.com/tracks/ddf094dd778a3303.jpg",
+      "price": 500,
+      "inDate": "2026-12-02T00:00:00Z",
+      "outDate": "2026-12-06T23:59:59.999Z"
+    }
+  ]
 }
