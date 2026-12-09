@@ -1,14 +1,4 @@
 {
   "newTracks": [],
-  "leftTracks": [
-    {
-      "id": "sid_placeholder_927",
-      "title": "Black Sheep",
-      "artist": "Metric",
-      "image": "https://cdn.fortnite-api.com/tracks/524a9b697ce78897.jpg",
-      "price": 3200,
-      "inDate": "2026-11-29T00:00:00Z",
-      "outDate": "2026-12-08T23:59:59.999Z"
-    }
-  ]
+  "leftTracks": []
 }
