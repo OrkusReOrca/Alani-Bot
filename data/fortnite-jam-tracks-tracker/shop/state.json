@@ -26,15 +26,6 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_696": {
-    "id": "sid_placeholder_696",
-    "title": "Rockstar",
-    "artist": "LISA",
-    "image": "https://cdn.fortnite-api.com/tracks/04a094918afe52c3.jpg",
-    "price": 500,
-    "inDate": "2026-12-06T00:00:00Z",
-    "outDate": "2026-12-09T23:59:59.999Z"
-  },
   "sid_placeholder_482": {
     "id": "sid_placeholder_482",
     "title": "Daisy 2.0",
@@ -206,11 +197,11 @@
     "inDate": "2026-12-07T00:00:00Z",
     "outDate": "2026-12-20T23:59:59.999Z"
   },
-  "sid_placeholder_10": {
-    "id": "sid_placeholder_10",
-    "title": "Party Rock Anthem",
-    "artist": "LMFAO ft. Lauren Bennett & GoonRock",
-    "image": "https://cdn.fortnite-api.com/tracks/312d8fd7df9aa082.jpg",
+  "sid_placeholder_595": {
+    "id": "sid_placeholder_595",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "image": "https://cdn.fortnite-api.com/tracks/140c7a74f8a8ea0d.jpg",
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
@@ -224,11 +215,11 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_595": {
-    "id": "sid_placeholder_595",
-    "title": "Smells Like Teen Spirit",
-    "artist": "Nirvana",
-    "image": "https://cdn.fortnite-api.com/tracks/140c7a74f8a8ea0d.jpg",
+  "sid_placeholder_10": {
+    "id": "sid_placeholder_10",
+    "title": "Party Rock Anthem",
+    "artist": "LMFAO ft. Lauren Bennett & GoonRock",
+    "image": "https://cdn.fortnite-api.com/tracks/312d8fd7df9aa082.jpg",
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
@@ -934,15 +925,6 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
-  },
-  "sid_placeholder_77": {
-    "id": "sid_placeholder_77",
-    "title": "Wolves",
-    "artist": "Selena Gomez w/ Marshmello",
-    "image": "https://cdn.fortnite-api.com/tracks/3b2d1f0ba5b25a97.jpg",
-    "price": 500,
-    "inDate": "2026-12-08T00:00:00Z",
-    "outDate": "2026-12-09T23:59:59.999Z"
   },
   "sid_placeholder_284": {
     "id": "sid_placeholder_284",
