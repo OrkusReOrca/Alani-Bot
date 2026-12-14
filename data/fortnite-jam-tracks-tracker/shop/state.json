@@ -53,15 +53,6 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_549": {
-    "id": "sid_placeholder_549",
-    "title": "Never Gonna Give You Up",
-    "artist": "Rick Astley",
-    "image": "https://cdn.fortnite-api.com/tracks/9dde32bcd2c348af.jpg",
-    "price": 500,
-    "inDate": "2026-12-12T00:00:00Z",
-    "outDate": "2026-12-13T23:59:59.999Z"
-  },
   "sid_placeholder_340": {
     "id": "sid_placeholder_340",
     "title": "Toxic",
@@ -656,6 +647,15 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
+  "sid_placeholder_682": {
+    "id": "sid_placeholder_682",
+    "title": "The Simpsons Main Title Theme",
+    "artist": "Danny Elfman",
+    "image": "https://cdn.fortnite-api.com/tracks/d0989107b682e266.jpg",
+    "price": 2400,
+    "inDate": "2026-12-14T00:00:00Z",
+    "outDate": "2026-12-17T23:59:59.999Z"
+  },
   "sid_placeholder_388": {
     "id": "sid_placeholder_388",
     "title": "Sugar, We're Goin Down",
@@ -701,20 +701,20 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_236": {
-    "id": "sid_placeholder_236",
-    "title": "Lux Æterna",
-    "artist": "Metallica",
-    "image": "https://cdn.fortnite-api.com/tracks/37efcd8ff0a4a3e2.jpg",
-    "price": 500,
-    "inDate": "2026-12-01T00:00:00Z",
-    "outDate": "2026-12-31T23:59:59.999Z"
-  },
   "sid_placeholder_184": {
     "id": "sid_placeholder_184",
     "title": "XO Tour Llif3",
     "artist": "Lil Uzi Vert",
     "image": "https://cdn.fortnite-api.com/tracks/773dca9c3a04615b.jpg",
+    "price": 500,
+    "inDate": "2026-12-01T00:00:00Z",
+    "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_236": {
+    "id": "sid_placeholder_236",
+    "title": "Lux Æterna",
+    "artist": "Metallica",
+    "image": "https://cdn.fortnite-api.com/tracks/37efcd8ff0a4a3e2.jpg",
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
