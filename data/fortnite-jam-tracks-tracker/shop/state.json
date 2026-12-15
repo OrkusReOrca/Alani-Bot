@@ -305,20 +305,20 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_528": {
-    "id": "sid_placeholder_528",
-    "title": "I Want It That Way",
-    "artist": "Backstreet Boys",
-    "image": "https://cdn.fortnite-api.com/tracks/b73db0b766e19c98.jpg",
-    "price": 500,
-    "inDate": "2026-12-01T00:00:00Z",
-    "outDate": "2026-12-31T23:59:59.999Z"
-  },
   "sid_placeholder_541": {
     "id": "sid_placeholder_541",
     "title": "Decade",
     "artist": "Dixie Flatline ft. Hatsune Miku",
     "image": "https://cdn.fortnite-api.com/tracks/10e32c187517e51c.jpg",
+    "price": 500,
+    "inDate": "2026-12-01T00:00:00Z",
+    "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_528": {
+    "id": "sid_placeholder_528",
+    "title": "I Want It That Way",
+    "artist": "Backstreet Boys",
+    "image": "https://cdn.fortnite-api.com/tracks/b73db0b766e19c98.jpg",
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
@@ -340,6 +340,15 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_799": {
+    "id": "sid_placeholder_799",
+    "title": "Big Guy (from \"The SpongeBob Movie: Search for SquarePants”)",
+    "artist": "Ice Spice",
+    "image": "https://cdn.fortnite-api.com/tracks/4c6e659840dc25e9.jpg",
+    "price": 3400,
+    "inDate": "2026-12-15T00:00:00Z",
+    "outDate": "2026-12-19T23:59:59.999Z"
   },
   "sid_placeholder_983": {
     "id": "sid_placeholder_983",
@@ -449,15 +458,6 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_991": {
-    "id": "sid_placeholder_991",
-    "title": "CONNECT:COMMUNE",
-    "artist": "FLAVOR FOLEY ft. Hatsune Miku",
-    "image": "https://cdn.fortnite-api.com/tracks/b0a043a9cc2b61f9.jpg",
-    "price": 2200,
-    "inDate": "2026-11-15T00:00:00Z",
-    "outDate": "2026-12-14T23:59:59.999Z"
-  },
   "sid_placeholder_391": {
     "id": "sid_placeholder_391",
     "title": "Locked Out Of Heaven",
@@ -528,7 +528,7 @@
     "image": "https://cdn.fortnite-api.com/tracks/934545a543b738aa.jpg",
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
-    "outDate": "2027-01-03T23:59:59.999Z"
+    "outDate": "2026-12-31T23:59:59.999Z"
   },
   "sid_placeholder_825": {
     "id": "sid_placeholder_825",
@@ -745,6 +745,15 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
+  },
+  "sid_placeholder_710": {
+    "id": "sid_placeholder_710",
+    "title": "Sweet Victory",
+    "artist": "David Glen Eisley, Bob Kulick",
+    "image": "https://cdn.fortnite-api.com/tracks/728f3b4650c8eb00.jpg",
+    "price": 3000,
+    "inDate": "2026-12-15T00:00:00Z",
+    "outDate": "2026-12-19T23:59:59.999Z"
   },
   "sid_placeholder_270": {
     "id": "sid_placeholder_270",
