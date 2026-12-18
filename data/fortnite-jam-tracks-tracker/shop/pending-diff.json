@@ -1,4 +1,330 @@
 {
-  "newTracks": [],
-  "leftTracks": []
+  "newTracks": [
+    {
+      "id": "sid_placeholder_876",
+      "title": "Self Aware",
+      "artist": "Temper City",
+      "image": "https://cdn.fortnite-api.com/tracks/2f0bb22120158418.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_827",
+      "title": "NOW OR NEVER",
+      "artist": "Tkandz, CXSPER",
+      "image": "https://cdn.fortnite-api.com/tracks/3353d31de4123ba6.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_44",
+      "title": "Thunder",
+      "artist": "Imagine Dragons",
+      "image": "https://cdn.fortnite-api.com/tracks/1d3a895f10eb9273.jpg",
+      "price": 1800,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-19T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_841",
+      "title": "Freakin' Out",
+      "artist": "Dexter and the Moonrocks",
+      "image": "https://cdn.fortnite-api.com/tracks/d701a11ec72f29f6.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_797",
+      "title": "One Last Breath (ATLiens Remix)",
+      "artist": "ATLiens",
+      "image": "https://cdn.fortnite-api.com/tracks/4de1b45677faa091.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_840",
+      "title": "Bazooka",
+      "artist": "Miami XO",
+      "image": "https://cdn.fortnite-api.com/tracks/f87bbe43d9dbd2c2.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_999",
+      "title": "Milk N Cookies",
+      "artist": "Coi Leray ft. Lucky Daye",
+      "image": "https://cdn.fortnite-api.com/tracks/fe6e255336aae70e.jpg",
+      "price": 500,
+      "inDate": "2026-12-17T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_839",
+      "title": "Waka Waka (This Time For Africa)",
+      "artist": "Shakira ft. Freshlyground",
+      "image": "https://cdn.fortnite-api.com/tracks/edad3da01ff1229e.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_1005",
+      "title": "Naughty List",
+      "artist": "Bigger Story Music",
+      "image": "https://cdn.fortnite-api.com/tracks/084fa33dc64dfb1a.jpg",
+      "price": 500,
+      "inDate": "2026-12-17T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_878",
+      "title": "Can You Feel My Heart",
+      "artist": "Bring Me The Horizon",
+      "image": "https://cdn.fortnite-api.com/tracks/72c0f35af2f03f7b.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_616",
+      "title": "PASSO BEM SOLTO - Slowed",
+      "artist": "ATLXS",
+      "image": "https://cdn.fortnite-api.com/tracks/fe7d265e026bbe33.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_715",
+      "title": "ACELERADA",
+      "artist": "sma$her & MXZI",
+      "image": "https://cdn.fortnite-api.com/tracks/143da39cd1c16476.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_144",
+      "title": "Me Too",
+      "artist": "Meghan Trainor",
+      "image": "https://cdn.fortnite-api.com/tracks/7a083f30d6a957f0.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_910",
+      "title": "Spend Dat",
+      "artist": "Yung Miami",
+      "image": "https://cdn.fortnite-api.com/tracks/c7a431becf41890b.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_891",
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "image": "https://cdn.fortnite-api.com/tracks/b46e4f7c31de0bb2.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_862",
+      "title": "Imposter Syndrome",
+      "artist": "Sidney Gish",
+      "image": "https://cdn.fortnite-api.com/tracks/915a52333b9bc521.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_860",
+      "title": "PARTY OF YOUR LIFETIME",
+      "artist": "On-lyne",
+      "image": "https://cdn.fortnite-api.com/tracks/51d22ab0596cf0e0.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_628",
+      "title": "Gimme Chocolate!!",
+      "artist": "BABYMETAL",
+      "image": "https://cdn.fortnite-api.com/tracks/6d18d50cec307d73.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_877",
+      "title": "Jane!",
+      "artist": "The Long Faces",
+      "image": "https://cdn.fortnite-api.com/tracks/69a8b194f585bd2b.jpg",
+      "price": 500,
+      "inDate": "2026-12-18T00:00:00Z",
+      "outDate": "2026-12-24T23:59:59.999Z"
+    }
+  ],
+  "leftTracks": [
+    {
+      "id": "sid_placeholder_585",
+      "title": "Free Bird",
+      "artist": "Lynyrd Skynyrd",
+      "image": "https://cdn.fortnite-api.com/tracks/39a3d8ac933ab07f.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_214",
+      "title": "Sabotage",
+      "artist": "Beastie Boys",
+      "image": "https://cdn.fortnite-api.com/tracks/f2f9bf420e874a50.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_985",
+      "title": "Laid to Rest",
+      "artist": "Lamb of God",
+      "image": "https://cdn.fortnite-api.com/tracks/4d8846d3a3468d00.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_988",
+      "title": "Paranoid",
+      "artist": "Black Sabbath",
+      "image": "https://cdn.fortnite-api.com/tracks/39294967aa55ee64.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_983",
+      "title": "Hangar 18",
+      "artist": "Megadeth",
+      "image": "https://cdn.fortnite-api.com/tracks/7d3f47d6710bce4c.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_476",
+      "title": "Fat Lip",
+      "artist": "Sum 41",
+      "image": "https://cdn.fortnite-api.com/tracks/002f769e1e855822.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_682",
+      "title": "The Simpsons Main Title Theme",
+      "artist": "Danny Elfman",
+      "image": "https://cdn.fortnite-api.com/tracks/d0989107b682e266.jpg",
+      "price": 500,
+      "inDate": "2026-12-14T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_338",
+      "title": "I'm Not Okay (I Promise)",
+      "artist": "My Chemical Romance",
+      "image": "https://cdn.fortnite-api.com/tracks/12008c21e2644151.jpg",
+      "price": 1500,
+      "inDate": "2026-12-16T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_489",
+      "title": "Godzilla",
+      "artist": "Blue Öyster Cult",
+      "image": "https://cdn.fortnite-api.com/tracks/764fb5e3e3ebbd64.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_989",
+      "title": "Texas Flood",
+      "artist": "Stevie Ray Vaughan",
+      "image": "https://cdn.fortnite-api.com/tracks/c8c79bd42b463a92.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_568",
+      "title": "I Love Rock N Roll",
+      "artist": "Joan Jett & The Blackhearts",
+      "image": "https://cdn.fortnite-api.com/tracks/293160da5b79bb7a.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_986",
+      "title": "Cliffs of Dover",
+      "artist": "Eric Johnson",
+      "image": "https://cdn.fortnite-api.com/tracks/4d11c54b913da6ac.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_210",
+      "title": "Before I Forget",
+      "artist": "Slipknot",
+      "image": "https://cdn.fortnite-api.com/tracks/afb0de1a570a97d7.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_232",
+      "title": "One",
+      "artist": "Metallica",
+      "image": "https://cdn.fortnite-api.com/tracks/1657b61e43043654.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_987",
+      "title": "Crazy Train",
+      "artist": "Ozzy Osbourne",
+      "image": "https://cdn.fortnite-api.com/tracks/3039b41e309688b4.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_211",
+      "title": "Bulls On Parade",
+      "artist": "Rage Against The Machine",
+      "image": "https://cdn.fortnite-api.com/tracks/f2b7b374b8336422.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_984",
+      "title": "Cowboys from Hell",
+      "artist": "Pantera",
+      "image": "https://cdn.fortnite-api.com/tracks/5d396250f99c511d.jpg",
+      "price": 500,
+      "inDate": "2026-12-11T00:00:00Z",
+      "outDate": "2026-12-17T23:59:59.999Z"
+    }
+  ]
 }
