@@ -1,41 +1,4 @@
 {
   "newTracks": [],
-  "leftTracks": [
-    {
-      "id": "sid_placeholder_886",
-      "title": "Saikyo Megami (最強女神†ウーサペコラ)",
-      "artist": "Usada Pekora",
-      "image": "https://cdn.fortnite-api.com/tracks/1ed7e649ba3498b3.jpg",
-      "price": 500,
-      "inDate": "2026-12-07T00:00:00Z",
-      "outDate": "2026-12-20T23:59:59.999Z"
-    },
-    {
-      "id": "sid_placeholder_889",
-      "title": "Say! Fanfare! (ファンファーレ!/白上フブキ [オリジナル曲])",
-      "artist": "Shirakami Fubuki",
-      "image": "https://cdn.fortnite-api.com/tracks/85d2b30e659b1681.jpg",
-      "price": 500,
-      "inDate": "2026-12-07T00:00:00Z",
-      "outDate": "2026-12-20T23:59:59.999Z"
-    },
-    {
-      "id": "sid_placeholder_888",
-      "title": "KONKON Beats (白上フブキ)",
-      "artist": "Shirakami Fubuki",
-      "image": "https://cdn.fortnite-api.com/tracks/75523b3ea85fe68b.jpg",
-      "price": 500,
-      "inDate": "2026-12-07T00:00:00Z",
-      "outDate": "2026-12-20T23:59:59.999Z"
-    },
-    {
-      "id": "sid_placeholder_887",
-      "title": "PEKORANDOMBRAIN! (ぺこらんだむぶれいん！[ホロライブ/兎田ぺこら])",
-      "artist": "Usada Pekora",
-      "image": "https://cdn.fortnite-api.com/tracks/631cec81e893c230.jpg",
-      "price": 1400,
-      "inDate": "2026-12-07T00:00:00Z",
-      "outDate": "2026-12-20T23:59:59.999Z"
-    }
-  ]
+  "leftTracks": []
 }
