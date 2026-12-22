@@ -1,23 +1,4 @@
 {
-  "newTracks": [
-    {
-      "id": "sid_placeholder_692",
-      "title": "Manchild",
-      "artist": "Sabrina Carpenter",
-      "image": "https://cdn.fortnite-api.com/tracks/6b54d4ae10a7742e.jpg",
-      "price": 500,
-      "inDate": "2026-12-22T00:00:00Z",
-      "outDate": "2026-12-26T23:59:59.999Z"
-    },
-    {
-      "id": "sid_placeholder_253",
-      "title": "We Like To Party! (The Vengabus)",
-      "artist": "Vengaboys",
-      "image": "https://cdn.fortnite-api.com/tracks/95ce805230beb803.jpg",
-      "price": 1800,
-      "inDate": "2026-12-22T00:00:00Z",
-      "outDate": "2026-12-23T23:59:59.999Z"
-    }
-  ],
+  "newTracks": [],
   "leftTracks": []
 }
