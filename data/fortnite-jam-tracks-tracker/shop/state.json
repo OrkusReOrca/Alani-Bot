@@ -107,6 +107,24 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
+  "sid_placeholder_1013": {
+    "id": "sid_placeholder_1013",
+    "title": "The Knife Dance",
+    "artist": "AJ Dispirito",
+    "image": "https://cdn.fortnite-api.com/tracks/bf07783fc2f687c2.jpg",
+    "price": 3000,
+    "inDate": "2026-12-24T00:00:00Z",
+    "outDate": "2027-01-02T23:59:59.999Z"
+  },
+  "sid_placeholder_1012": {
+    "id": "sid_placeholder_1012",
+    "title": "Disassembly Required",
+    "artist": "Liam Vickers",
+    "image": "https://cdn.fortnite-api.com/tracks/b11ea383a4b615c4.jpg",
+    "price": 3000,
+    "inDate": "2026-12-24T00:00:00Z",
+    "outDate": "2027-01-02T23:59:59.999Z"
+  },
   "sid_placeholder_266": {
     "id": "sid_placeholder_266",
     "title": "Unsainted",
@@ -746,15 +764,6 @@
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
   },
-  "sid_placeholder_699": {
-    "id": "sid_placeholder_699",
-    "title": "SnowMix♪",
-    "artist": "Marasy ft. Hatsune Miku",
-    "image": "https://cdn.fortnite-api.com/tracks/a65fdd235d31ab13.jpg",
-    "price": 2200,
-    "inDate": "2026-12-19T00:00:00Z",
-    "outDate": "2026-12-23T23:59:59.999Z"
-  },
   "sid_placeholder_270": {
     "id": "sid_placeholder_270",
     "title": "Paradise City",
@@ -925,15 +934,6 @@
     "price": 500,
     "inDate": "2026-12-01T00:00:00Z",
     "outDate": "2026-12-31T23:59:59.999Z"
-  },
-  "sid_placeholder_253": {
-    "id": "sid_placeholder_253",
-    "title": "We Like To Party! (The Vengabus)",
-    "artist": "Vengaboys",
-    "image": "https://cdn.fortnite-api.com/tracks/95ce805230beb803.jpg",
-    "price": 1800,
-    "inDate": "2026-12-22T00:00:00Z",
-    "outDate": "2026-12-23T23:59:59.999Z"
   },
   "sid_placeholder_284": {
     "id": "sid_placeholder_284",
