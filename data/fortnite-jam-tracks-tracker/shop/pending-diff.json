@@ -1,4 +1,14 @@
 {
-  "newTracks": [],
+  "newTracks": [
+    {
+      "id": "sid_placeholder_12",
+      "title": "Bring Me To Life",
+      "artist": "Evanescence",
+      "image": "https://cdn.fortnite-api.com/tracks/31834d241cfdb0d3.jpg",
+      "price": 500,
+      "inDate": "2026-12-26T00:00:00Z",
+      "outDate": "2026-12-27T23:59:59.999Z"
+    }
+  ],
   "leftTracks": []
 }
