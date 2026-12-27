@@ -1,4 +1,96 @@
 {
-  "newTracks": [],
-  "leftTracks": []
+  "newTracks": [
+    {
+      "id": "sid_placeholder_905",
+      "title": "The Other Promise",
+      "artist": "Yoko Shimomura",
+      "image": "https://cdn.fortnite-api.com/tracks/f809e8e879ff4776.jpg",
+      "price": 500,
+      "inDate": "2026-12-27T00:00:00Z",
+      "outDate": "2026-12-31T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_906",
+      "title": "yes baby",
+      "artist": "Madison Beer",
+      "image": "https://cdn.fortnite-api.com/tracks/a7ac8f21b74ed64b.jpg",
+      "price": 500,
+      "inDate": "2026-12-27T00:00:00Z",
+      "outDate": "2026-12-31T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_904",
+      "title": "Dearly Beloved",
+      "artist": "Yoko Shimomura",
+      "image": "https://cdn.fortnite-api.com/tracks/8723f69a1e9df17a.jpg",
+      "price": 500,
+      "inDate": "2026-12-27T00:00:00Z",
+      "outDate": "2026-12-31T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_598",
+      "title": "Make You Mine",
+      "artist": "Madison Beer",
+      "image": "https://cdn.fortnite-api.com/tracks/acbc11c9713d4bd9.jpg",
+      "price": 500,
+      "inDate": "2026-12-27T00:00:00Z",
+      "outDate": "2026-12-31T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_908",
+      "title": "complexity",
+      "artist": "Madison Beer",
+      "image": "https://cdn.fortnite-api.com/tracks/a23eb5872c04d31d.jpg",
+      "price": 500,
+      "inDate": "2026-12-27T00:00:00Z",
+      "outDate": "2026-12-31T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_907",
+      "title": "bittersweet",
+      "artist": "Madison Beer",
+      "image": "https://cdn.fortnite-api.com/tracks/ac6b58e08dc2d37e.jpg",
+      "price": 500,
+      "inDate": "2026-12-27T00:00:00Z",
+      "outDate": "2026-12-31T23:59:59.999Z"
+    }
+  ],
+  "leftTracks": [
+    {
+      "id": "sid_placeholder_979",
+      "title": "Princess",
+      "artist": "Drake",
+      "image": "https://cdn.fortnite-api.com/tracks/eeb30ba3cfb8c124.jpg",
+      "price": 2800,
+      "inDate": "2026-12-05T00:00:00Z",
+      "outDate": "2026-12-26T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_977",
+      "title": "Whisper My Name",
+      "artist": "Drake",
+      "image": "https://cdn.fortnite-api.com/tracks/8f9e3fefc8b67c84.jpg",
+      "price": 500,
+      "inDate": "2026-12-05T00:00:00Z",
+      "outDate": "2026-12-26T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_978",
+      "title": "NOKIA",
+      "artist": "Drake",
+      "image": "https://cdn.fortnite-api.com/tracks/cf6366cbbaf9dd77.jpg",
+      "price": 500,
+      "inDate": "2026-12-05T00:00:00Z",
+      "outDate": "2026-12-26T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_692",
+      "title": "Manchild",
+      "artist": "Sabrina Carpenter",
+      "image": "https://cdn.fortnite-api.com/tracks/6b54d4ae10a7742e.jpg",
+      "price": 500,
+      "inDate": "2026-12-22T00:00:00Z",
+      "outDate": "2026-12-26T23:59:59.999Z"
+    }
+  ]
 }
