@@ -1,4 +1,32 @@
 {
-  "newTracks": [],
+  "newTracks": [
+    {
+      "id": "sid_placeholder_939",
+      "title": "Hell's Greatest Dad",
+      "artist": "Hazbin Hotel",
+      "image": "https://cdn.fortnite-api.com/tracks/9239d5695ccdac96.jpg",
+      "price": 4000,
+      "inDate": "2027-01-02T00:00:00Z",
+      "outDate": "2027-01-06T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_940",
+      "title": "Happy Day in Hell",
+      "artist": "Hazbin Hotel",
+      "image": "https://cdn.fortnite-api.com/tracks/7a834ad5d8beca12.jpg",
+      "price": 4000,
+      "inDate": "2027-01-02T00:00:00Z",
+      "outDate": "2027-01-06T23:59:59.999Z"
+    },
+    {
+      "id": "sid_placeholder_263",
+      "title": "Tití Me Preguntó",
+      "artist": "Bad Bunny",
+      "image": "https://cdn.fortnite-api.com/tracks/c4925d2b3ffad8ab.jpg",
+      "price": 500,
+      "inDate": "2027-01-01T00:00:00Z",
+      "outDate": "2027-01-07T23:59:59.999Z"
+    }
+  ],
   "leftTracks": []
 }
